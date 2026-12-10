@@ -114,29 +114,7 @@ Android 카메라로 손과 얼굴의 랜드마크를 추적하고, 칫솔을 �
 
 카메라 프레임의 랜드마크 추론과 양치 동작 분석은 **Android 앱에서 수행**합니다. **Spring Boot 백엔드**는 계정 인증, 프로필, 양치 기록, 지역·캐릭터 정보와 사진 업로드·조회를 담당합니다.
 
-```mermaid
-flowchart LR
-    subgraph APP[Android 앱]
-        CAMERA[CameraX] --> VISION[MediaPipe 손 · 얼굴 랜드마크]
-        VISION --> ANALYZER[양치 동작 분석]
-        ANALYZER --> UI[Jetpack Compose 게임 · 가이드]
-        VISION --> FILTER[얼굴 필터 · Canvas 파티클]
-        FILTER --> UI
-        PHOTO[사진 촬영 · 갤러리 · 캘린더]
-        UI --> PHOTO
-        API[API Repository]
-        UI --> API
-        PHOTO --> API
-    end
-    API <-->|REST API · JWT| SERVER[Spring Boot]
-    SERVER --> AUTH[계정 · 인증]
-    SERVER --> PROFILE[프로필 · 양치 기록 · 사진]
-    SERVER --> WORLD[지역 · 캐릭터 · 획득 상태]
-    AUTH --> DB[(MySQL)]
-    PROFILE --> DB
-    WORLD --> DB
-    PROFILE --> FILES[사진 파일 저장소]
-```
+![티스큐어 서비스 아키텍처: Android·MediaPipe, CI/CD, 서버 배포 및 모니터링 구성](https://raw.githubusercontent.com/TeethCure/.github/main/profile/assets/service-architecture.png)
 
 <br/>
 
