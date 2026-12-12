@@ -6,7 +6,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/teethcure-mascot.png" width="170" alt="티스큐어 캐릭터" />
+  <img src="./assets/teethcure_intro.gif" width="170" alt="티스큐어 캐릭터" />
 </p>
 
 <strong>티스큐어(TeethCure)</strong>는 아이들의 양치 활동에 **카메라 기반 동작 인식과 게이미피케이션**을 결합한 **어린이 양치 도우미 서비스**입니다.
