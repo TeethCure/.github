@@ -6,7 +6,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TeethCure/TeethCure-Game/master/assets/readme/teethcure-mascot.png" width="170" alt="티스큐어 캐릭터" />
+  <img src="./assets/teethcure-mascot.png" width="170" alt="티스큐어 캐릭터" />
 </p>
 
 <strong>티스큐어(TeethCure)</strong>는 아이들의 양치 활동에 **카메라 기반 동작 인식과 게이미피케이션**을 결합한 **어린이 양치 도우미 서비스**입니다.
@@ -42,7 +42,7 @@
 
 ## 🗺️ 티스큐어의 모험은 이렇게 이어져요
 
-![모험 선택, 양치 게임, 캐릭터 구출, 기록 쌓기로 이어지는 서비스 흐름](https://raw.githubusercontent.com/TeethCure/TeethCure-Game/master/assets/readme/service-journey.png)
+![모험 선택, 양치 게임, 캐릭터 구출, 기록 쌓기로 이어지는 서비스 흐름](./assets/service-journey.png)
 
 아이 프로필을 선택하고 모험을 시작합니다. 양치 가이드와 물 뱉기 안내를 따라 미션을 마무리한 뒤, 캐릭터 보상과 사진·캘린더 기록으로 성취를 남깁니다.
 
@@ -55,7 +55,7 @@
 거품, 과일, 수정, 구름, 치과 도시를 테마로 한 지역을 여행합니다. 모험할 지역과 캐릭터를 살펴보고 양치 미션에 참여합니다.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TeethCure/TeethCure-Game/master/assets/readme/world-map.png" width="540" alt="티스티스별 월드맵 원화" />
+  <img src="./assets/world-map.png" width="540" alt="티스티스별 월드맵 원화" />
 </p>
 
 <br/>
@@ -79,8 +79,8 @@ Android 카메라로 손과 얼굴의 랜드마크를 추적하고, 칫솔을 �
 <table>
   <tr><th>정화 전</th><th>정화 후</th></tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/TeethCure/TeethCure-Game/master/assets/readme/character-before.png" width="220" alt="정화 전 캐릭터 원화" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/TeethCure/TeethCure-Game/master/assets/readme/character-after.png" width="220" alt="정화 후 캐릭터 원화" /></td>
+    <td align="center"><img src="./assets/character-before.png" width="220" alt="정화 전 캐릭터 원화" /></td>
+    <td align="center"><img src="./assets/character-after.png" width="220" alt="정화 후 캐릭터 원화" /></td>
   </tr>
 </table>
 
@@ -91,7 +91,7 @@ Android 카메라로 손과 얼굴의 랜드마크를 추적하고, 칫솔을 �
 양치 후에는 물 뱉기 안내를 따라 마무리합니다. 구한 캐릭터와 함께 기념사진을 찍고, 아이 프로필별 갤러리와 캘린더에서 날짜별 기록을 돌아볼 수 있습니다.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TeethCure/TeethCure-Game/master/assets/readme/gargle-guide.png" width="180" alt="물 뱉기 안내에 사용하는 일러스트" />
+  <img src="./assets/gargle-guide.png" width="180" alt="물 뱉기 안내에 사용하는 일러스트" />
 </p>
 
 > 캐릭터·월드맵·안내 이미지는 프로젝트에 사용한 원화입니다.
@@ -114,7 +114,7 @@ Android 카메라로 손과 얼굴의 랜드마크를 추적하고, 칫솔을 �
 
 카메라 프레임의 랜드마크 추론과 양치 동작 분석은 **Android 앱에서 수행**합니다. **Spring Boot 백엔드**는 계정 인증, 프로필, 양치 기록, 지역·캐릭터 정보와 사진 업로드·조회를 담당합니다.
 
-![티스큐어 서비스 아키텍처: Android·MediaPipe, CI/CD, 서버 배포 및 모니터링 구성](https://raw.githubusercontent.com/TeethCure/.github/main/profile/assets/service-architecture.png)
+![티스큐어 서비스 아키텍처: Android·MediaPipe, CI/CD, 서버 배포 및 모니터링 구성](./assets/service-architecture.png)
 
 <br/>
 
